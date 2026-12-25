@@ -11,6 +11,7 @@ interface TrackedLinkProps {
   eventParams?: Record<string, string | number | boolean | undefined>;
   target?: string;
   rel?: string;
+  'aria-current'?: 'true';
 }
 
 /**
@@ -33,6 +34,7 @@ export function TrackedLink({
   eventParams,
   target,
   rel,
+  'aria-current': ariaCurrent,
 }: TrackedLinkProps) {
   const handleClick = () => {
     const linkText = typeof children === 'string' ? children : 'link';
@@ -60,6 +62,7 @@ export function TrackedLink({
         className={className}
         target={target}
         rel={rel}
+        aria-current={ariaCurrent}
       >
         {children}
       </a>
