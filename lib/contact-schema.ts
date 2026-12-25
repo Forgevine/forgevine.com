@@ -8,6 +8,8 @@ export const projectTypes = [
   'Other',
 ] as const;
 
+export type ProjectType = (typeof projectTypes)[number];
+
 export const contactSchema = z.object({
   name: z
     .string()
