@@ -50,7 +50,7 @@ result. You can start editing the page by modifying `app/page.tsx`; the page
 auto-updates as you edit.
 
 The site uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts)
-to load Geist and Geist Mono.
+to load Young Serif, Libre Franklin, and Reenie Beanie.
 
 ## Google Analytics
 
