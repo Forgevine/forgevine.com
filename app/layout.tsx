@@ -1,17 +1,25 @@
 import type { Metadata } from "next";
-import { Geist, Geist_Mono } from "next/font/google";
+import { Libre_Franklin, Reenie_Beanie, Young_Serif } from "next/font/google";
 import { GoogleAnalytics } from "@next/third-parties/google";
 import { TrackedPageView } from "@/components/TrackedPageView";
 import "./globals.css";
+import "./site.css";
 
-const geistSans = Geist({
-  variable: "--font-geist-sans",
+const libreFranklin = Libre_Franklin({
+  variable: "--font-libre-franklin",
   subsets: ["latin"],
 });
 
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
+const youngSerif = Young_Serif({
+  variable: "--font-young-serif",
   subsets: ["latin"],
+  weight: "400",
+});
+
+const reenieBeanie = Reenie_Beanie({
+  variable: "--font-reenie-beanie",
+  subsets: ["latin"],
+  weight: "400",
 });
 
 const siteUrl = "https://forgevine.com";
@@ -81,7 +89,7 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body
-        className={`${geistSans.variable} ${geistMono.variable} antialiased`}
+        className={`${libreFranklin.variable} ${youngSerif.variable} ${reenieBeanie.variable} antialiased`}
       >
         {children}
         <script
